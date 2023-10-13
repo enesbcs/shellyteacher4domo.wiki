@@ -1,8 +1,8 @@
 ShellyTeacher4Domoticz has multiple templates for Shelly2PM. When you are using your device in cover mode, the two switch devices will be unavailable and two roller devices has to be enabled in Domoticz. (which are disabled by default)
 
-The first on is "Roller 0" which only able to use Open/Close/Stop commands.
+The first one is "Roller 0" which only able to use Open/Close/Stop commands.
 
-The second on named as "Roller Pos (MqttControl)" which can be used to set position in case you are using Domoticz 2023 beta 15601 or later stable. And of course, you have to enable "MQTT Control" option at the Shelly side. And thats all.
+The second one named as "Roller Pos (MqttControl)" which can be used to set position in case you are using Domoticz 2023 beta 15601 or later stable. And of course, you have to enable "MQTT Control" option at the Shelly side. And thats all.
 
 The third one named as "Roller Pos (Obsolote)" which can be used to set position, but as Domoticz are unable to assemble a proper JSON MQTT reply, a Script has to be installed into the Shelly 2PM:
 
